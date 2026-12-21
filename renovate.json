@@ -1,4 +1,14 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "dependencyDashboard": true
+  "dependencyDashboard": true,
+  "regexManagers": [
+    {
+      "description": "Update chart version and appVersion in Helm Chart.yaml from the image tag",
+      "fileMatch": ["(^|/)Chart\\.yaml$"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\nversion: [\"']?(?<currentValue>[^\"'\\s]+)",
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\nappVersion: [\"']?(?<currentValue>[^\"'\\s]+)"
+      ]
+    }
+  ]
 }

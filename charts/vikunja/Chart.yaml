@@ -2,7 +2,9 @@ apiVersion: v2
 name: vikunja
 description: The to-do app to organize your life.
 type: application
-version: 0.3.0
+# renovate: datasource=docker depName=vikunja/vikunja
+version: 2.9.1
+# renovate: datasource=docker depName=vikunja/vikunja
 appVersion: 2.9.1
 maintainers:
   - name: allanger

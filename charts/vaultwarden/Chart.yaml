@@ -2,7 +2,9 @@ apiVersion: v2
 name: vaultwarden
 description: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 type: application
-version: 3.14.0
+# renovate: datasource=docker depName=ghcr.io/dani-garcia/vaultwarden
+version: 1.38.0
+# renovate: datasource=docker depName=ghcr.io/dani-garcia/vaultwarden
 appVersion: 1.38.0
 maintainers:
   - name: allanger

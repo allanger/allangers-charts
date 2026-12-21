@@ -4,7 +4,9 @@ name: penpot-frontend
 description: |-
   Penpot: The open-source design tool for design and code collaboration
 type: application
-version: 0.3.0
+# renovate: datasource=docker depName=penpotapp/frontend
+version: 2.20.0
+# renovate: datasource=docker depName=penpotapp/frontend
 appVersion: 2.20.0
 maintainers:
   - name: allanger
