@@ -2,8 +2,8 @@ apiVersion: v2
 name: gotosocial
 description: Fast, fun, small ActivityPub server.
 type: application
-version: 0.3.0
-appVersion: 0.22.1
+version: 0.4.0
+appVersion: 0.22.6
 maintainers:
   - name: allanger
     email: allanger@zohomail.com
